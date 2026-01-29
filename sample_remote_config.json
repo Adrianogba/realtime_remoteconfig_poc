@@ -1,0 +1,15 @@
+{
+    "app_bar_title": "My Awesome App",
+    "main_text": "Hello from Firebase Realtime Remote Config!",
+    "fab_icon_name": "add",
+    "app_bar_background_type": "color",
+    "app_bar_background_color": "#6200EE",
+    "app_bar_background_image": "https://images.unsplash.com/photo-1557683316-973673baf926?w=800",
+    "primary_color": "#6200EE",
+    "secondary_color": "#03DAC6",
+    "background_color": "#FFFFFF",
+    "text_color": "#212121",
+    "app_bar_text_color": "#FFFFFF",
+    "fab_color": "#03DAC6",
+    "fab_icon_color": "#000000"
+}
